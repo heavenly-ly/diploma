@@ -1,0 +1,14 @@
+# Локальное окружение
+.env
+db/
+node_modules/
+skills/
+
+# Исходные материалы (не перераспространяем — см. sources/README.md)
+upload/
+
+# Временные файлы
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
